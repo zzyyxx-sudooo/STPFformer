@@ -42,13 +42,13 @@ fatty_acid_value, mda_content, amylose_content
 The dataset is hosted on Hugging Face:
 
 ```
-https://huggingface.co/datasets/<hf-user>/STPFformer-data
+https://huggingface.co/datasets/zzyyxx-sudooo/STPFformer-data
 ```
 
 Download it and put `millet.csv` next to `inference.py`:
 
 ```bash
-hf download <hf-user>/STPFformer-data millet.csv --repo-type dataset --local-dir .
+hf download zzyyxx-sudooo/STPFformer-data millet.csv --repo-type dataset --local-dir .
 ```
 
 ## Usage
